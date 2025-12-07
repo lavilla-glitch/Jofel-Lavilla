@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jofel Lavilla- Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Lavilla Professional Website</h2>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <div class="bar" id="bar1"></div>
+        <div class="bar" id="bar2"></div>
+        <div class="bar" id="bar3"></div>
+    </div>
+
+    <nav id="navMenu">
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#projects" onclick="toggleMenu()">My Projects</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </nav>
+</header>
+
+<div id="overlay" onclick="toggleMenu()"></div>
+
+<section id="home" class="hero">
+    <div class="profile-box">
+        <img src="/profile png.jpg" class="profile-img">
+        <h1>Hello, I’m Jofel Lavilla</h1>
+        <p class="tagline">Aspiring Programmer & ICT Student</p>
+    </div>
+
+    <p class="hero-text">
+        I focus on developing my skills in web and software development, creating projects that challenge me, and continuously improving to reach my goals in the tech industry.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+</section>
+
+<div class="about">
+    <h2>About Me</h2>
+
+    <p class="about-text">
+        I am an enthusiastic ICT student with a strong interest in software development and modern web technologies. I enjoy building projects that challenge my creativity and improve my technical skills. My goal is to become a professional programmer who can develop efficient, user-friendly applications and contribute to meaningful digital solutions. I am committed to continuous learning, exploring new tools, and improving my craft in the tech industry.
+    </p>
+</div>
+
+<section id="projects" class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+        <div class="project-card">
+            <img src="/portfolio website.jpg" alt="">
+            <h3>Portfolio Website</h3>
+            <p>A modern portfolio website built using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="/simple calculator.jpg" alt="">
+            <h3>Simple Calculator</h3>
+            <p>A clean and user-friendly calculator UI project in JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <img src="/student record.png" alt="">
+            <h3>Student Record System</h3>
+            <p>A simple Tkinter-based student information management program.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>If you have any questions, project ideas, or opportunities, feel free to reach out. I’m always open to collaborating and learning from others.</p>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button class="btn">Send Message</button>
+    </form>
+
+    <div class="social-info">
+        <p><b>Facebook:</b> Jofel Lavilla</p>
+        <p><b>Instagram:</b> Lavilla_Jofel</p>
+        <p><b>Location:</b> Ulayan, Calinog, Iloilo</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 • Designed & Developed by Jofel Lavilla.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
